@@ -5,7 +5,7 @@
 **System Software & AI/ML Engineer Candidate | IT Engineering @ UTC (GPA 3.20/4.0, Expected Sep 2027)**
 
 [![Portfolio](https://img.shields.io/badge/Live_Portfolio-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mauhung160204-cloud.github.io)
-[![Resume](https://img.shields.io/badge/1--Page_CV_(PDF)-10B981?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://mauhung160204-cloud.github.io/assets/NguyenMauHung_CV.pdf)
+[![Resume](https://img.shields.io/badge/1--Page_CV_(PDF)-10B981?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://mauhung160204-cloud.github.io/NguyenMauHung_CV.pdf)
 [![Email](https://img.shields.io/badge/Email-18181B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mauhung160204@gmail.com)
 
 </div>
@@ -24,10 +24,10 @@
 
 | Project | Domain | Key Verified Results | Standalone Demo |
 | :--- | :--- | :--- | :---: |
-| **Grounded Multimodal RAG with Citations** | LLMs / VLMs / RAG | **97.47%** Groundedness • **71.88%** Recall@3 • **80.0%** Abstention F1 • **0.35s** latency | [Live Demo](https://mauhung160204-cloud.github.io/mmrag/) |
-| **MobileNetV4 Facial Analysis & Android App** | Computer Vision / Edge AI | **522K+** face images • **6.1x** mobile speedup (`380.1ms → 62.3ms`) • FiLM `+0.70pp (p=0.0022)` | [Live Demo](https://mauhung160204-cloud.github.io/mobilenetv4/) |
-| **NYC Mobility Data Lakehouse** | Big Data / Lakehouse | **143.58M** trips (`141.97M` clean + `1.60M` quarantined) • Iceberg compaction `1,193 → 754` files | [Live Demo](https://mauhung160204-cloud.github.io/nyc-lakehouse/) |
-| **AutoParts E-Commerce & AI Diagnostics** | Full-Stack / Vision AI | React + Node + PostgreSQL GIN Trigram • PyTorch YOLOv8 + Gemini AI • Docker CI/CD | [Live Demo](https://mauhung160204-cloud.github.io/autoparts-ai/) |
+| **Grounded Multimodal RAG with Citations** | LLMs / VLMs / RAG | **97.47%** Groundedness • **71.88%** Recall@3 • **80.0%** Abstention F1 • **0.35s** latency | [Live Demo](https://mauhung160204-cloud.github.io/demo/multimodal-rag-citations) |
+| **MobileNetV4 Facial Analysis & Android App** | Computer Vision / Edge AI | **522K+** face images • **6.1x** mobile speedup (`380.1ms → 62.3ms`) • FiLM `+0.70pp (p=0.0022)` | [Live Demo](https://mauhung160204-cloud.github.io/demo/mobilenetv4-android-face-ai) |
+| **NYC Mobility Data Lakehouse** | Big Data / Lakehouse | **143.58M** trips (`141.97M` clean + `1.60M` quarantined) • Iceberg compaction `1,193 → 754` files | [Live Demo](https://mauhung160204-cloud.github.io/demo/nyc-mobility-data-lakehouse) |
+| **AutoParts E-Commerce & AI Diagnostics** | Full-Stack / Vision AI | React + Node + PostgreSQL GIN Trigram • PyTorch YOLOv8 + Gemini AI • Docker CI/CD | [Live Demo](https://mauhung160204-cloud.github.io/demo/autoparts-ai-diagnostics) |
 
 ---
 
